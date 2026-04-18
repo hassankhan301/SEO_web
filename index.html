@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Rental UI</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Top bar */
+.top-bar {
+  background: #ff5f00;
+  color: #000;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+/* Header */
+.header {
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+/* Main card */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  width: 80%;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tab {
+  padding: 8px 15px;
+  border-radius: 20px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: black;
+  color: white;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.button {
+  background: #ff5f00;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.footer-banner {
+  margin-top: 20px;
+  background: #eee;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero {
+  margin-top: 40px;
+  background: #ff5f00;
+  color: black;
+  padding: 40px;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="top-bar">113 years of SIXT. 113 years of tradition.</div>
+
+<div class="header">
+  <div class="logo">SIXT</div>
+  <div class="nav">
+    <div>Help</div>
+    <div>Manage bookings</div>
+    <div>Login</div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <div class="tabs">
+      <div class="tab active">Cars</div>
+      <div class="tab">Trucks</div>
+      <div class="tab">Subscription</div>
+      <div class="tab">Airport transfer</div>
+    </div>
+
+    <div class="input-group">
+      <input type="text" placeholder="Airport, city or address">
+    </div>
+
+    <div class="row">
+      <input type="date">
+      <input type="time">
+      <input type="date">
+      <input type="time">
+    </div>
+
+    <br>
+    <button class="button">Show cars</button>
+
+    <div class="footer-banner">
+      <div>SIXT ONE: Drive more, save more!</div>
+      <div>Join now</div>
+    </div>
+  </div>
+</div>
+
+<div class="hero">
+  MEMBER-ONLY RATES WITH SIXT ONE
+</div>
+
+</body>
+</html>
